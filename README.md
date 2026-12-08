@@ -47,25 +47,21 @@ The complete bibliography of all 32 cited works is available in [references.bib]
 
 ## Comparative Analysis and Figure Generation
 
-The comparative analysis examines the methodological families in terms of perceptual representations, transfer mechanisms, real-world data requirements, generalization, and adaptation.
+The comparative analysis examines visual sim-to-real approaches in terms of perceptual representations, transfer mechanisms, real-world data requirements, generalization, and adaptation.
 
-Evidence extracted from the selected literature was organized into structured datasets containing documented capabilities and open research challenges. These records were aggregated according to the methodological families and used as inputs to the Python figure generation scripts.
-
-The supporting analysis materials are organized as follows:
+Evidence extracted from the selected literature was organized into structured datasets of documented capabilities and open research challenges. The records were aggregated by methodological family and used as inputs to a Python script for figure generation.
 
 | Directory | Contents |
 |---|---|
-| [data/](data/) | Literature-derived evidence records and aggregated datasets |
-| [scripts/](scripts/) | Python scripts used to generate the survey figures |
-| [figures/](figures/) | Generated visualizations presented in the manuscript |
+| [data/](data/) | Extracted literature evidence and aggregated datasets |
+| [scripts/](scripts/) | Python figure generation script |
+| [figures/](figures/) | Generated figures presented in the manuscript |
 
-The generated figures correspond to three components of the survey:
+The script generates the following figures:
 
-- **Figure 1 — Methodological Taxonomy:** Classification of visual sim-to-real transfer approaches into six methodological families.
-- **Figure 2 — Research Coverage:** Distribution of documented generalization and adaptation capabilities across methodological families.
-- **Figure 3 — Open Research Challenges:** Distribution of documented research challenges across methodological families.
-
-The datasets and scripts are included to provide transparency in the comparative analysis and support reproducibility of the visualizations. The aggregated distributions reflect documented evidence within the selected literature rather than exhaustive research coverage or relative methodological effectiveness.
+- **Figure 1 — Methodological Taxonomy**
+- **Figure 2 — Research Coverage**
+- **Figure 3 — Open Research Challenges**
 
 ## Publication Access
 
