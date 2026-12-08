@@ -53,7 +53,7 @@ Evidence extracted from the selected literature was organized into structured da
 
 | Directory | Contents |
 |---|---|
-| [data/](data/) | Extracted literature evidence and aggregated datasets |
+| [data/](data/) | Processed datasets used in the comparative analysis |
 | [scripts/](scripts/) | Python figure generation script |
 | [figures/](figures/) | Generated figures presented in the manuscript |
 
