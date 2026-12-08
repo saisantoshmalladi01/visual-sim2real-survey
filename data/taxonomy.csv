@@ -1,0 +1,29 @@
+Paper ID,Title,Primary code,Primary category
+P01,ViserDex: Visual Sim-to-Real for Robust Dexterous In-hand Reorientation,D,Realistic and generative simulation
+P02,Using Simulation and Domain Adaptation to Improve Efficiency of Deep Robotic Grasping,B,Visual domain adaptation
+P03,RoboTwin 2.0: A Scalable Data Generator and Benchmark with Strong Domain Randomization for Robust Bimanual Robotic Manipulation,A,Visual domain randomization
+P04,VDS-Nav: Volumetric Depth-Based Safe Navigation for Aerial Robots–Bridging the Sim-to-Real Gap,C,Transferable visual representations
+P05,ReBot: Scaling Robot Learning with Real-to-Sim-to-Real Robotic Video Synthesis,D,Realistic and generative simulation
+P06,Robust Visual Sim-to-Real Transfer for Robotic Manipulation,A,Visual domain randomization
+P07,RE3SIM: Generating High-Fidelity Simulation Data via 3D-Photorealistic Real-to-Sim for Robotic Manipulation,D,Realistic and generative simulation
+P08,RetinaGAN: An Object-aware Approach to Sim-to-Real Transfer,B,Visual domain adaptation
+P09,Object Detection Using Sim2Real Domain Randomization for Robotic Applications,A,Visual domain randomization
+P10,Sim-To-Real via Sim-To-Sim: Data-Efficient Robotic Grasping via Randomized-To-Canonical Adaptation Networks,B,Visual domain adaptation
+P11,Self-Supervised Sim-to-Real Adaptation for Visual Robotic Manipulation,E,Adaptive visual perception
+P12,Grounding Sim-to-Real Generalization in Robotic Manipulation: An Empirical Study with Vision-Language-Action Models,A,Visual domain randomization
+P13,Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids,C,Transferable visual representations
+P14,VGBVS: Distilling Visual Geometry Priors for Robust Sim-to-Real Visual Servoing,C,Transferable visual representations
+P15,RoboTransfer: Controllable Geometry-Consistent Video Diffusion for Manipulation Policy Transfer,D,Realistic and generative simulation
+P16,Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation,F,Mixed-domain learning
+P17,A Real-to-Sim-to-Real Approach to Robotic Manipulation with VLM-Generated Iterative Keypoint Rewards,D,Realistic and generative simulation
+P18,DexPoint: Generalizable Point Cloud Reinforcement Learning for Sim-to-Real Dexterous Manipulation,C,Transferable visual representations
+P19,RL-CycleGAN: Reinforcement Learning Aware Simulation-to-Real,B,Visual domain adaptation
+P20,Sim-to-Real Robot Learning from Pixels with Progressive Nets,C,Transferable visual representations
+P21,DIRL: Domain-Invariant Representation Learning for Sim-to-Real Transfer,B,Visual domain adaptation
+P22,Adaptive Extrinsic Alignment for Sim-to-Real Depth-Based Mapless Robot Navigation,E,Adaptive visual perception
+P23,Domain randomization for transferring deep neural networks from simulation to the real world,A,Visual domain randomization
+P24,Reconciling Reality through Simulation: A Real-to-Sim-to-Real Approach for Robust Manipulation,D,Realistic and generative simulation
+P25,GeCo-SRT: Geometry-aware Continual Adaptation for Cross-Task Sim-to-Real Transfer,E,Adaptive visual perception
+P26,VR-Goggles for Robots: Real-to-Sim Domain Adaptation for Visual Control,B,Visual domain adaptation
+P27,Depth-PC: Sim-to-Real Transfer for Zero-Shot Visual Servoing via Cross-Modal Fusion,C,Transferable visual representations
+P28,VR-Robo: A Real-to-Sim-to-Real Framework for Visual Robot Navigation and Locomotion,D,Realistic and generative simulation

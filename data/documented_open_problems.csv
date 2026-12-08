@@ -1,0 +1,16 @@
+Methodological family,Open problem,Supporting studies
+Adaptive visual perception,Autonomous continual adaptation,2
+Adaptive visual perception,Robust and interaction-aware perception,1
+Mixed-domain learning,Generalization and scalable interaction,1
+Realistic and generative simulation,Foundation-model reliability,1
+Realistic and generative simulation,Generalization and scalable interaction,3
+Realistic and generative simulation,Physical / temporal simulation consistency,3
+Realistic and generative simulation,Robust and interaction-aware perception,2
+Transferable visual representations,Generalization and scalable interaction,2
+Transferable visual representations,Physical / temporal simulation consistency,1
+Transferable visual representations,Robust and interaction-aware perception,2
+Visual domain adaptation,Generalization and scalable interaction,1
+Visual domain adaptation,Physical / temporal simulation consistency,3
+Visual domain adaptation,Robust and interaction-aware perception,1
+Visual domain randomization,Foundation-model reliability,1
+Visual domain randomization,Generalization and scalable interaction,2

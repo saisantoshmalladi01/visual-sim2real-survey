@@ -1,0 +1,17 @@
+Methodological family,Capability,Supporting studies
+Adaptive visual perception,Continual cross-task adaptation,1
+Adaptive visual perception,Deployment-time adaptation,1
+Adaptive visual perception,Limited real-data adaptation,1
+Adaptive visual perception,Viewpoint / camera pose changes,1
+Realistic and generative simulation,Visual appearance / lighting / occlusion,1
+Realistic and generative simulation,Zero-shot real-robot policy transfer,1
+Transferable visual representations,Cross-embodiment / hardware variation,1
+Transferable visual representations,Unseen environments / scenes,1
+Transferable visual representations,Unseen objects,2
+Transferable visual representations,Visual appearance / lighting / occlusion,1
+Transferable visual representations,Zero-shot real-robot policy transfer,3
+Visual domain adaptation,Limited real-data adaptation,1
+Visual domain adaptation,Unseen objects,2
+Visual domain adaptation,Zero-shot real-robot policy transfer,1
+Visual domain randomization,Visual appearance / lighting / occlusion,3
+Visual domain randomization,Zero-shot real-robot policy transfer,2
